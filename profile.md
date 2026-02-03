@@ -4,25 +4,29 @@
 
 \## Interests
 
-\- Programming
+\- Competitive programming
 
-\- Learning new technologies
+\- Web development
 
-\- Problem solving
+\- Learning Git and GitHub
+
+\- Exploring software engineering best practices
 
 
 
 \## What I Hope to Learn
 
-\- Proper GitHub workflow
+\- Industry-level Git workflows
 
-\- Collaboration using pull requests
+\- How pull requests improve collaboration
+
+\- Writing clean and meaningful commit histories
 
 
 
 \## Fun Fact
 
-I enjoy debugging code more than writing it.
+I like understanding how tools work internally rather than just using them.
 
 
 
